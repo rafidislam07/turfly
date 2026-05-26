@@ -1,0 +1,17 @@
+import { SelectHTMLAttributes } from "react";
+
+import { cn } from "@/lib/utils";
+
+export function Select({ className, children, ...props }: SelectHTMLAttributes<HTMLSelectElement>) {
+  return (
+    <select
+      className={cn(
+        "w-full rounded-2xl border border-border bg-card px-4 py-3 text-sm text-white outline-none focus:border-primary",
+        className
+      )}
+      {...props}
+    >
+      {children}
+    </select>
+  );
+}
